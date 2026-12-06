@@ -98,7 +98,8 @@ nav{padding:12px 16px 22px!important}
 .kp{stroke-dasharray:1;stroke-dashoffset:1;animation:kdraw .92s ease-in-out forwards}
 .kdot{opacity:0;transform-box:fill-box;transform-origin:center;animation:kpop .38s ease-out forwards}
 @keyframes kdraw{to{stroke-dashoffset:0}}@keyframes kpop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:none}}
-.ldr{animation:ldrout .62s ease 6.15s forwards}@keyframes ldrout{to{opacity:0;visibility:hidden}}
+.ldr{animation:ldrout .62s ease 6.15s forwards}
+.ldr.skip{animation:ldrout .45s ease .6s forwards}.ldr.skip .kd,.ldr.skip .kp{animation:none;stroke-dashoffset:0}.ldr.skip .kdot{animation:none;opacity:1}.ldr.skip .skiphint{opacity:0}@keyframes ldrout{to{opacity:0;visibility:hidden}}
 @media(prefers-reduced-motion:reduce){.kd,.kp{animation:none;stroke-dashoffset:0}.kdot{animation:none;opacity:1}.ldr{animation:ldrout .3s 1.2s forwards}}
 .bgl{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .pdots{display:none!important}
